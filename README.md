@@ -1,30 +1,30 @@
 # PongClub App
 
-PongClub（https://pongclub.club）的手机 App：网站的全部功能，加上桌面小组件“约球”，在手机主屏幕上直接看到今天谁去球馆。
+The phone app for PongClub (https://pongclub.club): everything on the website, plus a "Who's playing" home-screen widget that shows who is going to the club today.
 
-## 下载（Android）
+## Download (Android)
 
-**[下载 pongclub.apk](https://github.com/parkyz681/pongclub-app/releases/latest/download/pongclub.apk)**（始终是最新版本）
+**[Download pongclub.apk](https://github.com/parkyz681/pongclub-app/releases/latest/download/pongclub.apk)** (always the latest version)
 
-所有版本：[Releases](https://github.com/parkyz681/pongclub-app/releases)
+All versions: [Releases](https://github.com/parkyz681/pongclub-app/releases)
 
-## 安装
+## Install
 
-1. 在手机上点上面的链接下载 `pongclub.apk`，下载完成后打开它。
-2. 如果提示“不允许安装未知来源的应用”，按提示允许浏览器（或文件管理器）安装应用。
-3. 如果出现 Google Play Protect 提示，选“仍然安装”。这是因为 App 不是从应用商店下载的。
+1. On your phone, tap the link above to download `pongclub.apk`, then open the file.
+2. If your phone says apps from unknown sources are not allowed, follow the prompt to let your browser (or file manager) install apps.
+3. If Google Play Protect shows a warning, choose "Install anyway". This appears because the app does not come from an app store.
 
-需要 Android 8.0 或更新版本。
+Requires Android 8.0 or later.
 
-## 添加小组件
+## Add the widget
 
-1. 打开 App，在“我的”页面登录。
-2. 在手机主屏幕空白处长按 → 小组件 → PongClub → 把“约球”拖到主屏幕。
+1. Open the app and sign in on "My page".
+2. Long-press an empty spot on your home screen → Widgets → PongClub → drag "Who's playing" onto the home screen.
 
-## 更新
+## Update
 
-下载新版本直接安装即可，会覆盖旧版本，登录信息和小组件都保留。
+Download and install the new version. It replaces the old one, and you stay signed in with your widget in place.
 
 ## iPhone
 
-iPhone 版暂时不提供下载，请在 Safari 里打开 https://pongclub.club 使用。
+There is no iPhone download yet. Open https://pongclub.club in Safari instead.
